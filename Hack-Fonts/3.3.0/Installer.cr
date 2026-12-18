@@ -3,10 +3,10 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}")
 
         moveFile(   path:       "#{buildDirectoryPath}/usr",
-                    newPath: "#{builtSoftwareDirectoryPath}/#{Ism.settings.rootPath}/usr")
+                    newPath: "#{builtSoftwareDirectoryPath}/#{rootPath}/usr")
     end
 
 end
