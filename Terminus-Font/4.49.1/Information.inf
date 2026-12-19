@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://terminus-font.sourceforge.net/
 DEPENDENCIES
-        @ProgrammingLanguages-Main:Python>=3.5.0
-        @XorgBase-Main:Bdftopcf>=1.1.0
+    @ProgrammingLanguages-Main:Python>=3.5.0
+    @XorgBase-Main:Bdftopcf>=1.1.0
