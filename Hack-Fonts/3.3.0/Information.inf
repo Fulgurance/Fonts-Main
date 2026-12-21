@@ -1,5 +1,3 @@
-PORT
-    Fonts-Main
 NAME
     Hack-Fonts
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    A typeface designed for source code
+    Adds a monospaced typeface designed for source code and terminal applications.
 WEBSITE
     https://github.com/source-foundry/Hack
 DEPENDENCIES

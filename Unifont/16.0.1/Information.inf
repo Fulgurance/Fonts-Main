@@ -1,5 +1,3 @@
-PORT
-    Fonts-Main
 NAME
     Unifont
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    GNU Unifont part of the GNU Project
+    Maps Unicode characters to bitmap glyphs for consoles and other text displays.
 WEBSITE
     https://unifoundry.com/unifont/
 DEPENDENCIES

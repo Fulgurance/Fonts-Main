@@ -1,5 +1,3 @@
-PORT
-    Fonts-Main
 NAME
     Font-Bh-Ttf
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    X.org bh ttf font
+    Installs Bigelow and Holmes TrueType fonts for applications using the X font system.
 WEBSITE
     https://www.x.org
 DEPENDENCIES

@@ -1,5 +1,3 @@
-PORT
-    Fonts-Main
 NAME
     Terminus-Font
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Monospaced font designed for long work with computers
+    Renders monospaced bitmap text designed for terminals and virtual Linux consoles.
 WEBSITE
     https://terminus-font.sourceforge.net/
 DEPENDENCIES

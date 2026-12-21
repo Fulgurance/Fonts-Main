@@ -1,5 +1,3 @@
-PORT
-    Fonts-Main
 NAME
     Dejavu-Lgc-Fonts-Ttf
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Font family based upon Bitstream Vera with TTF (Lgc)
+    Includes the Latin, Greek and Cyrillic subset of the DejaVu TrueType font family.
 WEBSITE
     https://github.com/dejavu-fonts/dejavu-fonts
 DEPENDENCIES
