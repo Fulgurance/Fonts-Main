@@ -3,10 +3,10 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/fonts/dejavu")
+        createDirectory(path: "#{stagedPath}usr/share/fonts/dejavu")
 
-        copyFile(   "#{buildDirectoryPath}/ttf/*.ttf",
-                    "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/fonts/dejavu/")
+        copyFile(   path: "#{buildPath}/ttf/*.ttf",
+                    targetPath: "#{stagedPath}usr/share/fonts/dejavu/")
     end
 
 end

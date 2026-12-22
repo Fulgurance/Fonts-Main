@@ -3,22 +3,22 @@ class Target < ISM::Software
     def configure
         super
 
-        configureSource(arguments:  "--prefix=/usr",
-                        path:       buildDirectoryPath)
+        runConfigureCommand(arguments:  "--prefix=/usr",
+                        path:       buildPath)
     end
 
     def build
         super
 
-        makeSource( arguments:  "otb",
-                    path: buildDirectoryPath)
+        runMakeCommand( arguments:  "otb",
+                    path: buildPath)
     end
 
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install-otb install fontdir",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install-otb install fontdir",
+                    path:       buildPath)
     end
 
 end
