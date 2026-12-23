@@ -11,3 +11,13 @@ WEBSITE
 DEPENDENCIES
     @ProgrammingLanguages-Main:Python>=3.5.0
     @XorgBase-Main:Bdftopcf>=1.1.0
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr
+    phases: Configure
