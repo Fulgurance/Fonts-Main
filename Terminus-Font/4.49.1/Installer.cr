@@ -5,21 +5,21 @@ class Target < ISM::Software
 
         runLocalTool(name: "Configure",
                      arguments: "--prefix=/usr",
-                     path: buildPath)
+                     path: inSourceBuildPath)
     end
 
     def build
         super
 
         runMakeCommand( arguments:  "otb",
-                    path: buildPath)
+                    path: inSourceBuildPath)
     end
 
     def prepareInstallation
         super
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install-otb install fontdir",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
     end
 
 end

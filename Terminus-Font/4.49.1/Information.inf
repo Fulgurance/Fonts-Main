@@ -10,21 +10,14 @@ WEBSITE
     https://terminus-font.sourceforge.net/
 DEPENDENCIES
     @ProgrammingLanguages-Main:Python>=3.5.0
-
     @XorgBase-Main:Bdftopcf>=1.1.0
 BUILDDEPENDENCIES
     @ProgrammingLanguages-Main:Python>=3.5.0
-
     @XorgBase-Main:Bdftopcf>=1.1.0
-
     @Shells-Main:Bash
-
     @ProgrammingTools-Main:Binutils
-
     @Utilities-Main:Coreutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure

@@ -5,7 +5,7 @@ class Target < ISM::Software
 
         createDirectory(path: "#{stagedPath}/usr/share/fonts/unifont")
 
-        copyFile(   path: "#{buildPath}/Unifont-#{version}.pcf",
+        copyFile(   path: "#{inSourceBuildPath}/Unifont-#{version}.pcf",
                     targetPath: "#{stagedPath}/usr/share/fonts/unifont/unifont.pcf")
     end
 

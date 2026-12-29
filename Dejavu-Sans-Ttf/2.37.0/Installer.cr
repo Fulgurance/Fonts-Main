@@ -5,7 +5,7 @@ class Target < ISM::Software
 
         createDirectory(path: "#{stagedPath}usr/share/fonts/dejavu")
 
-        copyFile(   path: "#{buildPath}/ttf/*.ttf",
+        copyFile(   path: "#{inSourceBuildPath}/ttf/*.ttf",
                     targetPath: "#{stagedPath}usr/share/fonts/dejavu/")
     end
 

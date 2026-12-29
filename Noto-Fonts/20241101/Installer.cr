@@ -5,7 +5,7 @@ class Target < ISM::Software
 
         createDirectory(path: "#{stagedPath}")
 
-        moveFile(   path:       "#{buildPath}/usr",
+        moveFile(   path:       "#{inSourceBuildPath}/usr",
                     newPath: "#{stagedPath}/usr")
     end
 
